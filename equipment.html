@@ -1,0 +1,33 @@
+<main class="container main-content">
+        <h2>Equipment Inventory & Issue/Return Tracking</h2>
+        <p class="page-subtitle">Real-time stock tracking with automatic quantity updates on issue and return.</p>
+
+        <div class="action-box mt-20">
+            <input type="text" id="searchEquipment" placeholder="Search equipment by name or category..." onkeyup="filterEquipment()" style="width:100%;">
+            
+            <h4 class="mt-20">Issue / Return Checkout</h4>
+            <form onsubmit="handleIssueReturn(event)" class="form-row mt-10">
+                <input type="text" id="userName" placeholder="Student ID / Faculty Name" required>
+                <select id="itemSelect" required></select>
+                <select id="actionType">
+                    <option value="Issue">Issue Item</option>
+                    <option value="Return">Return Item</option>
+                </select>
+                <button type="submit" class="btn-primary">Record Transaction</button>
+            </form>
+        </div>
+
+        <div class="table-container mt-20">
+            <table id="equipmentTable">
+                <thead>
+                    <tr><th>Item Name</th><th>Category</th><th>Total Stock</th><th>Available Now</th><th>Condition</th></tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+        <div class="card mt-20">
+            <h4>Recent Issue & Return Transactions</h4>
+            <ul id="activityLog" class="activity-list mt-10"></ul>
+        </div>
+    </main>

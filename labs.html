@@ -1,0 +1,20 @@
+<main class="container main-content">
+        <h2>Laboratory Management & Allocation</h2>
+        <p class="page-subtitle">Live lab availability, instructors, and batch allocations.</p>
+
+        <div id="labsContainer" class="grid mt-20"></div>
+
+        <div class="action-box mt-20">
+            <h4>Update Lab Allocation & Status</h4>
+            <form onsubmit="allocateLab(event)" class="form-row mt-10">
+                <select id="allocLabId" required></select>
+                <input type="text" id="allocBatch" placeholder="Batch Name (e.g. MCA Sem 1)" required>
+                <input type="text" id="allocTime" placeholder="Time Slot (e.g. 10:00 AM - 1:00 PM)" required>
+                <select id="allocStatus">
+                    <option value="Available">Available</option>
+                    <option value="Maintenance">Maintenance</option>
+                </select>
+                <button type="submit" class="btn-primary">Update Allocation</button>
+            </form>
+        </div>
+    </main>
